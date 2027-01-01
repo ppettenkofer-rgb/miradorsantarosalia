@@ -234,7 +234,7 @@ const translations = {
         rulePetsTitle: "Geen huisdieren",
         rulePetsText: "Huisdieren zijn niet toegestaan in het appartement en op het terras.",
         ruleDepositTitle: "Borg",
-        ruleDepositText: "Bij aankomst geldt een borg van €500. De borg wordt na vertrek en controle van het appartement terugbetaald, mits er geen schade of extra kosten zijn.",
+        ruleDepositText: "De borg van €500 wordt vooraf samen met de huurbetaling in rekening gebracht, niet bij aankomst. De borg wordt na vertrek en controle van het appartement terugbetaald, mits er geen schade of extra kosten zijn.",
         rulesAgree: "Door het doen van een boeking verklaar je je akkoord met bovenstaand reglement. Vragen? Neem gerust contact op."
 
     },
@@ -473,7 +473,7 @@ const translations = {
         rulePetsTitle: "No pets",
         rulePetsText: "Pets are not allowed in the apartment or on the terrace.",
         ruleDepositTitle: "Security deposit",
-        ruleDepositText: "A security deposit of €500 is required on arrival. It will be refunded after departure and inspection of the apartment, provided there is no damage or additional costs.",
+        ruleDepositText: "A security deposit of €500 is charged in advance together with the rental payment, not on arrival. It will be refunded after departure and inspection of the apartment, provided there is no damage or additional costs.",
         rulesAgree: "By making a booking you agree to the house rules above. Questions? Please get in touch."
 
     },
@@ -712,7 +712,7 @@ const translations = {
         rulePetsTitle: "Keine Haustiere",
         rulePetsText: "Haustiere sind im Apartment und auf der Terrasse nicht gestattet.",
         ruleDepositTitle: "Kaution",
-        ruleDepositText: "Bei der Anreise wird eine Kaution von 500 € fällig. Sie wird nach der Abreise und Prüfung des Apartments zurückerstattet, sofern keine Schäden oder zusätzlichen Kosten entstanden sind.",
+        ruleDepositText: "Eine Kaution von 500 € wird im Voraus zusammen mit der Mietzahlung berechnet, nicht bei der Anreise. Sie wird nach der Abreise und Prüfung des Apartments zurückerstattet, sofern keine Schäden oder zusätzlichen Kosten entstanden sind.",
         rulesAgree: "Mit der Buchung erklären Sie sich mit der oben genannten Hausordnung einverstanden. Fragen? Kontaktieren Sie uns gerne."
 
     },
@@ -951,7 +951,7 @@ const translations = {
         rulePetsTitle: "Pas d'animaux",
         rulePetsText: "Les animaux ne sont pas autorisés dans l'appartement ni sur la terrasse.",
         ruleDepositTitle: "Caution",
-        ruleDepositText: "Une caution de 500 € est demandée à l'arrivée. Elle est restituée après le départ et l'inspection de l'appartement, sous réserve d'absence de dommages ou de frais supplémentaires.",
+        ruleDepositText: "Une caution de 500 € est facturée à l'avance avec le paiement de la location, et non à l'arrivée. Elle est restituée après le départ et l'inspection de l'appartement, sous réserve d'absence de dommages ou de frais supplémentaires.",
         rulesAgree: "En effectuant une réservation, vous acceptez le règlement ci-dessus. Des questions ? Contactez-nous."
 
     },
@@ -1190,7 +1190,7 @@ const translations = {
         rulePetsTitle: "No se admiten mascotas",
         rulePetsText: "No se admiten mascotas en el apartamento ni en la terraza.",
         ruleDepositTitle: "Fianza",
-        ruleDepositText: "A la llegada se requiere una fianza de 500 €. Se devolverá tras la salida y la inspección del apartamento, siempre que no haya daños ni gastos adicionales.",
+        ruleDepositText: "Se cobra una fianza de 500 € por adelantado junto con el pago del alquiler, no a la llegada. Se devolverá tras la salida y la inspección del apartamento, siempre que no haya daños ni gastos adicionales.",
         rulesAgree: "Al hacer una reserva, aceptas las normas anteriores. ¿Preguntas? Ponte en contacto con nosotros."
 
     },
@@ -1429,7 +1429,7 @@ const translations = {
         rulePetsTitle: "Bez zwierząt",
         rulePetsText: "Zwierzęta nie są dozwolone w apartamencie ani na tarasie.",
         ruleDepositTitle: "Kaucja",
-        ruleDepositText: "Przy przyjeździe wymagana jest kaucja w wysokości 500 €. Zostanie zwrócona po wyjeździe i kontroli apartamentu, o ile nie ma szkód ani dodatkowych kosztów.",
+        ruleDepositText: "Kaucja w wysokości 500 € jest naliczana z góry wraz z płatnością za najem, a nie przy przyjeździe. Zostanie zwrócona po wyjeździe i kontroli apartamentu, o ile nie ma szkód ani dodatkowych kosztów.",
         rulesAgree: "Dokonując rezerwacji, akceptujesz powyższy regulamin. Pytania? Skontaktuj się z nami."
 
     }
