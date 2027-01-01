@@ -1,4 +1,6 @@
 {
-  "updated": null,
-  "blocked": []
+  "updated": "2027-01-01",
+  "blocked": [
+    { "from": "2026-12-30", "to": "2027-01-07" }
+  ]
 }

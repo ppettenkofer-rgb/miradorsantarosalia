@@ -6,7 +6,6 @@
 const ADMIN_SALT = "mirador-sr-admin-v1";
 
 // SHA-256 van ADMIN_SALT + wachtwoord.
-// Standaardwachtwoord: Mirador2026!
 // Wijzig het wachtwoord via de instructie in README of door deze hash te vervangen.
 const ADMIN_PASSWORD_HASH =
     "a1dad076dca6951d64a80e1a9602d631a3bf0b5c56e72436146ac7a06d36ad7e";

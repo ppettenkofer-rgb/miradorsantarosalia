@@ -3,13 +3,15 @@
 // app.js
 // ==========================
 
-const SUPPORTED_LANGUAGES = ["nl", "en", "de", "fr"];
+const SUPPORTED_LANGUAGES = ["nl", "en", "de", "fr", "es", "pl"];
 
 const LOCALES = {
     nl: "nl-NL",
     en: "en-GB",
     de: "de-DE",
-    fr: "fr-FR"
+    fr: "fr-FR",
+    es: "es-ES",
+    pl: "pl-PL"
 };
 
 const pageTitles = {
@@ -20,7 +22,11 @@ const pageTitles = {
 
     de: "Mirador Santa Rosalia | Luxus Apartment Spanien",
 
-    fr: "Mirador Santa Rosalia | Appartement de Luxe Espagne"
+    fr: "Mirador Santa Rosalia | Appartement de Luxe Espagne",
+
+    es: "Mirador Santa Rosalia | Apartamento de Lujo España",
+
+    pl: "Mirador Santa Rosalia | Luksusowy Apartament Hiszpania"
 
 };
 
