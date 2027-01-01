@@ -66,7 +66,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Zwembad",
         galleryAltDining: "Eetkamer",
-        galleryAltBathroom: "Badkamer",
+        galleryAltBathroom: "Badkamer 1",
+        galleryAltBathroom2: "Badkamer 2",
         galleryAltHall: "Hal",
         galleryAltExterior: "Appartement van buiten — eerste verdieping links, herkenbaar aan de vissen aan de muur",
 
@@ -309,7 +310,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Pool",
         galleryAltDining: "Dining room",
-        galleryAltBathroom: "Bathroom",
+        galleryAltBathroom: "Bathroom 1",
+        galleryAltBathroom2: "Bathroom 2",
         galleryAltHall: "Hallway",
         galleryAltExterior: "Apartment from outside — first floor on the left, recognisable by the fish on the wall",
 
@@ -552,7 +554,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Pool",
         galleryAltDining: "Esszimmer",
-        galleryAltBathroom: "Badezimmer",
+        galleryAltBathroom: "Badezimmer 1",
+        galleryAltBathroom2: "Badezimmer 2",
         galleryAltHall: "Flur",
         galleryAltExterior: "Apartment von außen — erste Etage links, erkennbar an den Fischen an der Wand",
 
@@ -795,7 +798,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Piscine",
         galleryAltDining: "Salle à manger",
-        galleryAltBathroom: "Salle de bain",
+        galleryAltBathroom: "Salle de bain 1",
+        galleryAltBathroom2: "Salle de bain 2",
         galleryAltHall: "Entrée",
         galleryAltExterior: "L'appartement vu de l'extérieur — premier étage à gauche, reconnaissable aux poissons sur le mur",
 
@@ -1038,7 +1042,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Piscina",
         galleryAltDining: "Comedor",
-        galleryAltBathroom: "Baño",
+        galleryAltBathroom: "Baño 1",
+        galleryAltBathroom2: "Baño 2",
         galleryAltHall: "Recibidor",
         galleryAltExterior: "Apartamento desde fuera: primera planta a la izquierda, reconocible por los peces en la pared",
 
@@ -1281,7 +1286,8 @@ const translations = {
         galleryAltLagoon: "Crystal Lagoon",
         galleryAltPool: "Basen",
         galleryAltDining: "Jadalnia",
-        galleryAltBathroom: "Łazienka",
+        galleryAltBathroom: "Łazienka 1",
+        galleryAltBathroom2: "Łazienka 2",
         galleryAltHall: "Hol",
         galleryAltExterior: "Apartament z zewnątrz — pierwsze piętro po lewej, rozpoznawalny po rybach na ścianie",
 
