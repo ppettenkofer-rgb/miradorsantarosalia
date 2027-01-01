@@ -1977,3 +1977,12 @@ body.lightbox-open{
     }
 
 }
+
+/* Resort facilities photo cards */
+.resort-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2rem}
+.resort-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(18,35,43,.10);padding-bottom:1.1rem}
+.resort-card-media{position:relative}
+.resort-card-media img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.resort-photo-soon{position:absolute;right:.7rem;bottom:.7rem;background:rgba(14,31,40,.82);color:#fbf8f3;font-size:.78rem;padding:.28rem .6rem;border-radius:999px}
+.resort-card h3{margin:1rem 1.1rem .35rem;color:#16323f}
+.resort-card p{margin:0 1.1rem;color:#44555e;line-height:1.55}
