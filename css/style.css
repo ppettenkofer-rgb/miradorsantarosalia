@@ -74,7 +74,7 @@ h3{
 .eyebrow{
     display:block;
     font-family:var(--sans);
-    font-size:.72rem;
+    font-size:.55rem;
     font-weight:600;
     letter-spacing:.22em;
     text-transform:uppercase;
@@ -415,47 +415,49 @@ h3{
 }
 
 
-.hero-dog{
+.living-dog{
     position:absolute;
-    right:28px;
-    bottom:28px;
+    right:14px;
+    bottom:14px;
     z-index:2;
-    width:150px;
+    width:80px;
     margin:0;
-    padding:8px 8px 6px;
+    padding:5px 5px 4px;
     background:var(--white);
     border-radius:4px;
     box-shadow:0 18px 40px rgba(0,0,0,.35);
     transform:rotate(3deg);
 }
 
-.hero-dog img{
+.split-media .living-dog img{
     display:block;
     width:100%;
+    height:auto;
+    max-height:none;
     aspect-ratio:3/4;
     object-fit:cover;
     border-radius:2px;
 }
 
-.hero-dog figcaption{
+.living-dog figcaption{
     padding:7px 2px 3px;
     color:var(--ink);
-    font-size:.72rem;
+    font-size:.55rem;
     line-height:1.35;
     text-align:center;
 }
 
 @media (max-width:700px){
-    .hero-dog{
-        right:14px;
-        bottom:14px;
-        width:92px;
-        padding:5px 5px 4px;
+    .living-dog{
+        right:10px;
+        bottom:10px;
+        width:56px;
+        padding:4px 4px 3px;
         transform:rotate(2deg);
     }
-    .hero-dog figcaption{
+    .living-dog figcaption{
         padding-top:5px;
-        font-size:.58rem;
+        font-size:.46rem;
     }
 }
 
@@ -879,7 +881,7 @@ tbody tr:hover{
     gap:6px;
     margin-top:1rem;
     padding-bottom:2px;
-    font-size:.72rem;
+    font-size:.55rem;
     font-weight:600;
     letter-spacing:.1em;
     text-transform:uppercase;
@@ -1106,7 +1108,7 @@ tbody tr:hover{
 .rule-important h4{
     margin-bottom:.5rem;
     font-family:var(--sans);
-    font-size:.72rem;
+    font-size:.55rem;
     font-weight:600;
     letter-spacing:.16em;
     text-transform:uppercase;
@@ -1605,7 +1607,7 @@ tbody tr:hover{
 
     .calendar-summary{
         justify-content:center;
-        font-size:.72rem;
+        font-size:.55rem;
         padding:7px 10px;
     }
 
