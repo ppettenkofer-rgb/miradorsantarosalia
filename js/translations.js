@@ -52,7 +52,7 @@ const translations = {
         featureBathroomsTitle: "2 badkamers",
         featureBathroomsText: "Comfortabel voor gezinnen en vrienden.",
         featureTerraceTitle: "Groot terras",
-        featureTerraceText: "Ruimte om buiten te eten en te ontspannen.",
+        featureTerraceText: "Het hele jaar door vind je op het ruime balkon zowel zon als schaduw, heerlijk om te relaxen en buiten te eten.",
         featureWifiTitle: "Gratis wifi",
         featureWifiText: "Snel internet aanwezig.",
 
@@ -291,7 +291,7 @@ const translations = {
         featureBathroomsTitle: "2 bathrooms",
         featureBathroomsText: "Comfortable for families and friends.",
         featureTerraceTitle: "Large terrace",
-        featureTerraceText: "Space to dine and relax outdoors.",
+        featureTerraceText: "All year round, the spacious balcony offers both sun and shade — perfect for relaxing and dining outdoors.",
         featureWifiTitle: "Free Wi-Fi",
         featureWifiText: "Fast internet available.",
 
@@ -530,7 +530,7 @@ const translations = {
         featureBathroomsTitle: "2 Badezimmer",
         featureBathroomsText: "Komfortabel für Familien und Freunde.",
         featureTerraceTitle: "Große Terrasse",
-        featureTerraceText: "Platz zum Essen und Entspannen im Freien.",
+        featureTerraceText: "Das ganze Jahr über finden Sie auf dem geräumigen Balkon sowohl Sonne als auch Schatten – ideal zum Entspannen und Essen im Freien.",
         featureWifiTitle: "Kostenloses WLAN",
         featureWifiText: "Schnelles Internet vorhanden.",
 
@@ -769,7 +769,7 @@ const translations = {
         featureBathroomsTitle: "2 salles de bains",
         featureBathroomsText: "Confortable pour les familles et les amis.",
         featureTerraceTitle: "Grande terrasse",
-        featureTerraceText: "De l'espace pour manger et se détendre en plein air.",
+        featureTerraceText: "Toute l'année, le spacieux balcon offre à la fois soleil et ombre, parfait pour se détendre et manger en plein air.",
         featureWifiTitle: "Wi-Fi gratuit",
         featureWifiText: "Internet rapide disponible.",
 
@@ -1008,7 +1008,7 @@ const translations = {
         featureBathroomsTitle: "2 baños",
         featureBathroomsText: "Cómodo para familias y amigos.",
         featureTerraceTitle: "Terraza amplia",
-        featureTerraceText: "Espacio para comer y relajarse al aire libre.",
+        featureTerraceText: "Durante todo el año, el amplio balcón ofrece sol y sombra, perfecto para relajarse y comer al aire libre.",
         featureWifiTitle: "Wi-Fi gratuito",
         featureWifiText: "Internet rápido disponible.",
 
@@ -1247,7 +1247,7 @@ const translations = {
         featureBathroomsTitle: "2 łazienki",
         featureBathroomsText: "Wygodne dla rodzin i przyjaciół.",
         featureTerraceTitle: "Duży taras",
-        featureTerraceText: "Miejsce do jedzenia i relaksu na świeżym powietrzu.",
+        featureTerraceText: "Przez cały rok na przestronnym balkonie znajdziesz zarówno słońce, jak i cień – idealne miejsce do relaksu i jedzenia na świeżym powietrzu.",
         featureWifiTitle: "Bezpłatne Wi-Fi",
         featureWifiText: "Dostępny szybki internet.",
 
