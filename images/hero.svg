@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Zonsondergang bij Mirador Santa Rosalia">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e2233"/>
+      <stop offset="0.35" stop-color="#274a5c"/>
+      <stop offset="0.62" stop-color="#8a5b52"/>
+      <stop offset="0.78" stop-color="#d98f63"/>
+      <stop offset="0.9" stop-color="#f0b87f"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a4c58"/>
+      <stop offset="0.25" stop-color="#1c3a46"/>
+      <stop offset="1" stop-color="#0b1c25"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd9a0" stop-opacity="0.95"/>
+      <stop offset="0.4" stop-color="#ffcf8f" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffcf8f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#233d47"/>
+      <stop offset="1" stop-color="#182c35"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9a0" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1080" cy="620" r="300" fill="url(#glow)"/>
+  <circle cx="1080" cy="600" r="62" fill="#ffe1b0"/>
+  <path d="M0 640 C 180 600, 320 610, 470 635 C 600 656, 700 640, 820 625 C 980 605, 1120 620, 1260 645 C 1400 670, 1500 655, 1600 640 L1600 720 L0 720 Z" fill="url(#hills)" opacity="0.85"/>
+  <rect x="0" y="680" width="1600" height="320" fill="url(#sea)"/>
+  <rect x="1020" y="700" width="120" height="300" fill="url(#reflection)" opacity="0.5"/>
+  <g stroke="#ffd9a0" stroke-linecap="round" opacity="0.55">
+    <line x1="980" y1="720" x2="1180" y2="720" stroke-width="3"/>
+    <line x1="1000" y1="745" x2="1160" y2="745" stroke-width="2.5"/>
+    <line x1="1015" y1="772" x2="1145" y2="772" stroke-width="2"/>
+    <line x1="1030" y1="802" x2="1130" y2="802" stroke-width="1.6"/>
+    <line x1="1045" y1="836" x2="1115" y2="836" stroke-width="1.2"/>
+  </g>
+  <g stroke="#9fc4cf" stroke-width="1.4" opacity="0.18">
+    <line x1="120" y1="760" x2="420" y2="760"/>
+    <line x1="520" y1="800" x2="880" y2="800"/>
+    <line x1="200" y1="850" x2="520" y2="850"/>
+    <line x1="900" y1="880" x2="1320" y2="880"/>
+    <line x1="120" y1="920" x2="600" y2="920"/>
+    <line x1="760" y1="950" x2="1200" y2="950"/>
+  </g>
+  <g fill="none" stroke="#0b1a22" stroke-linecap="round">
+    <path d="M150 1000 C 158 900, 146 820, 166 742" stroke-width="9"/>
+    <path d="M166 742 C 120 700, 70 700, 24 720" stroke-width="5"/>
+    <path d="M166 742 C 124 688, 78 674, 34 686" stroke-width="5"/>
+    <path d="M166 742 C 160 680, 140 636, 116 606" stroke-width="5"/>
+    <path d="M166 742 C 202 690, 252 678, 296 690" stroke-width="5"/>
+    <path d="M166 742 C 220 702, 272 712, 314 732" stroke-width="5"/>
+    <path d="M166 742 C 178 690, 196 652, 220 622" stroke-width="4.5"/>
+    <path d="M166 742 C 130 730, 90 740, 58 762" stroke-width="4.5"/>
+    <path d="M1470 1000 C 1462 900, 1478 826, 1458 756" stroke-width="8"/>
+    <path d="M1458 756 C 1416 716, 1372 714, 1330 730" stroke-width="4.5"/>
+    <path d="M1458 756 C 1420 704, 1380 690, 1340 700" stroke-width="4.5"/>
+    <path d="M1458 756 C 1452 700, 1434 660, 1412 634" stroke-width="4.5"/>
+    <path d="M1458 756 C 1492 708, 1536 698, 1576 710" stroke-width="4.5"/>
+    <path d="M1458 756 C 1506 720, 1552 728, 1590 746" stroke-width="4.5"/>
+    <path d="M1458 756 C 1468 708, 1484 674, 1506 648" stroke-width="4"/>
+  </g>
+  <g fill="none" stroke="#0e2233" stroke-width="2.4" stroke-linecap="round" opacity="0.55">
+    <path d="M520 250 q 12 -12 24 0 q 12 -12 24 0"/>
+    <path d="M600 300 q 9 -9 18 0 q 9 -9 18 0"/>
+    <path d="M470 330 q 7 -7 14 0 q 7 -7 14 0"/>
+  </g>
+</svg>

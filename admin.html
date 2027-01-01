@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width,initial-scale=1.0">
+
+<title>Beheer | Mirador Santa Rosalia</title>
+
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#12232b">
+
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body class="admin-body">
+
+<main class="admin-shell">
+
+<section class="admin-login" id="adminLogin">
+
+<div class="admin-card admin-card--login">
+
+<span class="brand-mark" aria-hidden="true">M</span>
+
+<p class="eyebrow">Beheer</p>
+
+<h1>Beschikbaarheid</h1>
+
+<p class="admin-lead">Deze pagina is alleen bedoeld voor de eigenaar. Voer het wachtwoord in om de beschikbaarheid van het appartement te beheren.</p>
+
+<form id="loginForm" class="admin-form" novalidate>
+
+<label for="adminPassword">Wachtwoord</label>
+
+<input
+type="password"
+id="adminPassword"
+name="password"
+autocomplete="current-password"
+required>
+
+<button type="submit" class="btn btn--gold">Inloggen</button>
+
+<p class="admin-error" id="loginError" role="alert" hidden></p>
+
+</form>
+
+</div>
+
+</section>
+
+<section class="admin-panel" id="adminPanel" hidden>
+
+<header class="admin-header">
+
+<div>
+<p class="eyebrow">Beheer</p>
+<h1>Beschikbaarheid</h1>
+</div>
+
+<button type="button" class="admin-ghost" id="logoutButton">Uitloggen</button>
+
+</header>
+
+<div class="admin-grid">
+
+<div class="admin-card">
+
+<div class="admin-calendar-head">
+
+<button type="button" class="admin-arrow" id="adminPrev" aria-label="Vorige maand">‹</button>
+
+<p class="admin-month" id="adminMonth" aria-live="polite"></p>
+
+<button type="button" class="admin-arrow" id="adminNext" aria-label="Volgende maand">›</button>
+
+</div>
+
+<div id="adminCalendar"></div>
+
+<p class="admin-hint">Klik op een datum om die dag te blokkeren of vrij te geven. Klik op twee datums om in één keer een periode te blokkeren of vrij te geven.</p>
+
+</div>
+
+<aside class="admin-side">
+
+<div class="admin-card">
+
+<h2>Geblokkeerde periodes</h2>
+
+<ul class="admin-list" id="blockedList"></ul>
+
+<p class="admin-empty" id="blockedEmpty">Nog geen geblokkeerde periodes.</p>
+
+</div>
+
+<div class="admin-card">
+
+<h2>Publiceren</h2>
+
+<p class="admin-note">Download het bestand en upload het als <code>data/availability.json</code> naar de server. Bezoekers zien de geblokkeerde datums daarna in de kalender.</p>
+
+<div class="admin-actions">
+
+<button type="button" class="btn btn--gold" id="exportButton">Download availability.json</button>
+
+<label class="admin-file">
+<span>Importeren</span>
+<input type="file" id="importInput" accept="application/json">
+</label>
+
+<button type="button" class="admin-ghost admin-ghost--danger" id="resetButton">Alles wissen</button>
+
+</div>
+
+<p class="admin-status" id="adminStatus" role="status" aria-live="polite"></p>
+
+</div>
+
+</aside>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>

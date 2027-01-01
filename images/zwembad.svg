@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Zwembad">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d5f7a"/>
+      <stop offset="1" stop-color="#0e2c3a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#bfe9ef" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#bfe9ef" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="650" cy="110" r="220" fill="url(#glow)"/>
+  <path d="M240 520 V320 a160 160 0 0 1 320 0 V520 Z" fill="#ffffff" fill-opacity="0.06" stroke="#c19a5b" stroke-width="1.5"/>
+  <line x1="330" y1="400" x2="470" y2="400" stroke="#c19a5b" stroke-width="1.5"/>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, serif" font-size="40" fill="#f5ecdd">Zwembad</text>
+  <text x="400" y="492" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#c19a5b">SFEERIMPRESSIE</text>
+</svg>
