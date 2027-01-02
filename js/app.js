@@ -782,7 +782,7 @@ function setupLightbox() {
         lightbox.querySelector(".lightbox-close");
 
     const triggers = [
-        ...document.querySelectorAll(".gallery-item")
+        ...document.querySelectorAll(".gallery-item, .resort-photo-button")
     ];
 
     let lastTrigger = null;
