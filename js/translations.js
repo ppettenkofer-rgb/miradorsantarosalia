@@ -150,7 +150,7 @@ const translations = {
         period9: "Oktober (herfstvakantie)",
         period10: "November – december",
         period11: "Kerst",
-        pricesNote: "Indicatieve prijzen per nacht en per week (7 nachten). Voor vakantieperiodes (carnaval, Pasen, herfstvakantie en kerst) geldt het vakantietarief. Neem contact op voor beschikbaarheid, schoonmaakkosten en langere verblijven.",
+        pricesNote: "Indicatieve prijzen per nacht en per week (7 nachten). Voor vakantieperiodes (carnaval, Pasen, herfstvakantie en kerst) geldt het vakantietarief. De schoonmaakkosten worden altijd apart in rekening gebracht en zijn niet inbegrepen in deze prijzen. Neem contact op voor beschikbaarheid en langere verblijven.",
 
         resortEyebrow: "De omgeving",
         resortTitle: "Santa Rosalia Lake & Life Resort",
@@ -445,7 +445,7 @@ const translations = {
         period9: "October (autumn holiday)",
         period10: "November – December",
         period11: "Christmas",
-        pricesNote: "Indicative prices per night and per week (7 nights). Holiday rates apply during carnival, Easter, the autumn holiday and Christmas. Contact us for availability, cleaning costs and longer stays.",
+        pricesNote: "Indicative prices per night and per week (7 nights). Holiday rates apply during carnival, Easter, the autumn holiday and Christmas. Cleaning costs are always charged separately and are not included in these prices. Contact us for availability and longer stays.",
 
         resortEyebrow: "The surroundings",
         resortTitle: "Santa Rosalia Lake & Life Resort",
@@ -740,7 +740,7 @@ const translations = {
         period9: "Oktober (Herbstferien)",
         period10: "November – Dezember",
         period11: "Weihnachten",
-        pricesNote: "Richtpreise pro Nacht und pro Woche (7 Nächte). Für Ferienzeiten (Karneval, Ostern, Herbstferien und Weihnachten) gilt der Ferientarif. Kontaktieren Sie uns für Verfügbarkeit, Reinigungskosten und längere Aufenthalte.",
+        pricesNote: "Richtpreise pro Nacht und pro Woche (7 Nächte). Für Ferienzeiten (Karneval, Ostern, Herbstferien und Weihnachten) gilt der Ferientarif. Die Reinigungskosten werden immer gesondert berechnet und sind in diesen Preisen nicht enthalten. Kontaktieren Sie uns für Verfügbarkeit und längere Aufenthalte.",
 
         resortEyebrow: "Die Umgebung",
         resortTitle: "Santa Rosalia Lake & Life Resort",
@@ -1035,7 +1035,7 @@ const translations = {
         period9: "Octobre (vacances d'automne)",
         period10: "Novembre – décembre",
         period11: "Noël",
-        pricesNote: "Tarifs indicatifs par nuit et par semaine (7 nuits). Le tarif vacances s'applique pendant le carnaval, Pâques, les vacances d'automne et Noël. Contactez-nous pour la disponibilité, les frais de ménage et les séjours plus longs.",
+        pricesNote: "Tarifs indicatifs par nuit et par semaine (7 nuits). Le tarif vacances s'applique pendant le carnaval, Pâques, les vacances d'automne et Noël. Les frais de ménage sont toujours facturés séparément et ne sont pas inclus dans ces tarifs. Contactez-nous pour la disponibilité et les séjours plus longs.",
 
         resortEyebrow: "Les environs",
         resortTitle: "Santa Rosalia Lake & Life Resort",
@@ -1330,7 +1330,7 @@ const translations = {
         period9: "Octubre (vacaciones de otoño)",
         period10: "Noviembre – diciembre",
         period11: "Navidad",
-        pricesNote: "Precios orientativos por noche y por semana (7 noches). En periodos vacacionales (carnaval, Semana Santa, vacaciones de otoño y Navidad) se aplica la tarifa vacacional. Consúltanos disponibilidad, gastos de limpieza y estancias más largas.",
+        pricesNote: "Precios orientativos por noche y por semana (7 noches). En periodos vacacionales (carnaval, Semana Santa, vacaciones de otoño y Navidad) se aplica la tarifa vacacional. Los gastos de limpieza se cobran siempre por separado y no están incluidos en estos precios. Consúltanos disponibilidad y estancias más largas.",
 
         resortEyebrow: "El entorno",
         resortTitle: "Santa Rosalia Lake & Life Resort",
@@ -1625,7 +1625,7 @@ const translations = {
         period9: "Październik (ferie jesienne)",
         period10: "Listopad – grudzień",
         period11: "Boże Narodzenie",
-        pricesNote: "Ceny orientacyjne za noc i za tydzień (7 nocy). W okresach świątecznych (karnawał, Wielkanoc, ferie jesienne i Boże Narodzenie) obowiązuje taryfa świąteczna. Skontaktuj się w sprawie dostępności, kosztów sprzątania i dłuższych pobytów.",
+        pricesNote: "Ceny orientacyjne za noc i za tydzień (7 nocy). W okresach świątecznych (karnawał, Wielkanoc, ferie jesienne i Boże Narodzenie) obowiązuje taryfa świąteczna. Koszty sprzątania są zawsze naliczane osobno i nie są wliczone w te ceny. Skontaktuj się w sprawie dostępności i dłuższych pobytów.",
 
         resortEyebrow: "Okolica",
         resortTitle: "Santa Rosalia Lake & Life Resort",
